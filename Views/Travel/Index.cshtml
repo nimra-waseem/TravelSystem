@@ -1,0 +1,36 @@
+﻿@model List<Travel_Booking_System.Models.TravelPackage>
+
+<h2>All Travel Packages</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Destination</th>
+            <th>Duration</th>
+            <th>Price</th>
+            <th>Available</th>
+            
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var pkg in Model)
+        {
+            <tr>
+                <td>@pkg.PackageId</td>
+                <td>@pkg.PackageName</td>
+                <td>@pkg.Destination</td>
+                <td>@pkg.Duration</td>
+                <td>@pkg.Price</td>
+                <td>@pkg.Available</td>
+                <td>
+                    <a asp-action="Details" asp-controller="Travel" asp-route-id="@pkg.PackageId">View Details</a>
+                </td>
+                <td>
+                    <a asp-action="Book" asp-controller="Travel" asp-route-id="@pkg.PackageId">Book</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

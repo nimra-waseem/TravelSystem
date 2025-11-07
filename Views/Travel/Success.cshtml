@@ -1,0 +1,10 @@
+﻿@model Travel_Booking_System.Models.Booking;
+<h1>Booking Confirmation</h1>
+<div>
+    <h4>
+        Thank you, @Model.CustomerName, for booking the @Model.TravelPackage.PackageName package.
+        You TotalPrice is @Model.TotalAmount and for @Model.NumberOfTravelers travelers.
+        Booking Date: @Model.BookingDate.ToShortDateString()
+    </h4>
+</div>
+Click <a asp-controller="Travel" asp-action="Index">Here</a> to go back to view

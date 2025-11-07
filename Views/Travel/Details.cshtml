@@ -1,0 +1,17 @@
+﻿<html>
+    <head>
+        <body>
+
+            <div>
+                <p> <strong> Pakage Id:</strong> @ViewBag.PackageId</p>
+                <p> <strong> Pakage Name: </strong> @ViewBag.PakageName</p>
+                <p><strong>Destination: </strong>@ViewBag.Destination</p>
+                <p><strong>Duration: </strong> @ViewBag.Duration</p>
+                <p><strong>Price: </strong> @ViewBag.Price</p>
+                <p><strong>Available: </strong> @ViewBag.AvaiableSeats</p>
+            <a asp-controller="Travel" asp-action="Book" asp-route-id="@ViewBag.PackageId">BOOK NOW</a>
+
+        </div>
+        </body>
+    </head>
+</html>

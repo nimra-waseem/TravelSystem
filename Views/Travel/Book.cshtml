@@ -1,0 +1,33 @@
+﻿@model TravelPackage;
+
+<h2>Selected Package Details</h2>
+<div>
+    <h4>@Model.PackageName</h4><br />
+    <h4>@Model.Destination</h4><br />
+    <h4>@Model.Duration</h4><br />
+    <h4>@Model.Destination</h4><br />
+    <h4>@Model.Price</h4><br />
+    <h4>@Model.DepartureDate</h4><br />
+</div>
+
+<h2>Book you selected package</h2>
+<form asp-action="Book" asp-controller="Travel" method="post">
+    <div>
+        <label>Customer Name:</label><br />
+        <input type="text" name="CustomerName" required />
+    </div>
+    <br />
+    <div>
+        <label>Customer Email:</label><br />
+        <input type="email" name="CustomerEmail" required />
+    </div>
+    <br />
+    <div>
+        <label>Number of Travelers:</label><br />
+        <input type="number" name="NumberOfTravelers" min="1" required />
+    </div>
+    <br />
+    <input type="hidden" name="PackageId" value="@Model.PackageId" />
+
+    <button type="submit">Confirm Booking</button>
+</form>
